@@ -39,7 +39,7 @@ export async function readScenario(db, lock = false) {
   if (!scenario) throw problem(503, 'Skenario demo-v1 belum tersedia. Impor seed database proyek.');
   const alternatives = await rows('SELECT id, name FROM alternatives WHERE scenario_id=? ORDER BY code');
   const criteria = await rows('SELECT id, name, type, min_val AS min, max_val AS max, unit FROM criteria WHERE scenario_id=? ORDER BY code');
-  const judges = await rows('SELECT id, name FROM decision_makers WHERE scenario_id=? ORDER BY code');
+  const judges = await rows('SELECT id, code, name FROM decision_makers WHERE scenario_id=? ORDER BY code');
   const weights = await rows('SELECT w.* FROM criteria_weights w JOIN decision_makers d ON d.id=w.dm_id WHERE d.scenario_id=?');
   const scores = await rows('SELECT e.* FROM alternative_evaluations e JOIN decision_makers d ON d.id=e.dm_id WHERE d.scenario_id=?');
   for (const judge of judges) {

@@ -38,11 +38,34 @@ input { width: 76px; max-width: 100%; min-height: 38px; font-variant-numeric: ta
 input:invalid { border-color: #a13f23; }
 button { background: var(--green); border: 0; border-radius: 6px; padding: 10px 18px; color: white; font-weight: 700; }
 button:hover { background: #094c3c; }
-button:disabled { opacity: .65; cursor: wait; }
+button:disabled, button.btn-locked { opacity: .55; cursor: not-allowed; }
+button.btn-locked:hover { background: var(--green); }
 button.secondary,button.link { color: var(--green); background: transparent; }
 button.secondary { border: 1px solid #9bb1a5; }
 button.link { padding-inline: 0; text-decoration: underline; }
 :focus-visible { outline: 3px solid #886514; outline-offset: 3px; }
+.nav-lock { font-size: 12px; font-weight: 400; color: var(--muted); }
+.role-badges { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.badge { display: inline-block; padding: 3px 9px; border-radius: 4px; font-size: 12px; font-weight: 700; line-height: 1.4; }
+.badge-highest { background: #173d32; color: #ffffff; }
+.badge-member { background: #e4ece6; color: #172e29; }
+.badge-done { background: #dcfce7; color: #14532d; border: 1px solid #86efac; }
+.badge-pending { background: #fef3c7; color: #78350f; border: 1px solid #fcd34d; }
+.status-section { margin-top: 24px; }
+.dm-status-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 14px 0; }
+.dm-status-card { display: flex; flex-direction: column; gap: 6px; text-align: left; background: white; border: 1px solid var(--rule); border-radius: 6px; padding: 14px 16px; color: var(--ink); font-weight: 400; min-height: auto; }
+button.dm-status-card { cursor: pointer; }
+button.dm-status-card:hover { background: #f3f7f4; border-color: #9bb1a5; }
+button.dm-status-card.is-active { border: 2px solid var(--green); background: #f2f8f5; }
+.dm-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dm-card-role { font-size: 14px; color: var(--muted); }
+.dm-card-foot { margin-top: 4px; }
+.gate-box { margin-top: 28px; background: white; border: 1px solid var(--rule); border-radius: 6px; padding: 18px 20px; }
+.gate-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+.gate-note { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.gate-ready { color: var(--green); font-weight: 600; }
+.locked-panel { margin-top: 24px; background: white; border: 1px solid var(--rule); border-left: 5px solid #886514; border-radius: 6px; padding: 20px 22px; }
+.locked-intro { color: var(--muted); margin-bottom: 16px; }
 .table-wrap { overflow-x: auto; margin: 18px 0; }
 table { width: 100%; border-collapse: collapse; background: white; font-variant-numeric: tabular-nums; }
 th,td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--rule); }

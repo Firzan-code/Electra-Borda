@@ -4,7 +4,8 @@ import { current, history, problem, save, snapshot, transaction } from './databa
 
 const files = new Map([
   ['/', ['index.html', 'text/html']], ['/app.js', ['app.js', 'text/javascript']],
-  ['/electre.js', ['electre.js', 'text/javascript']], ['/style.css', ['style.css', 'text/css']]
+  ['/electre.js', ['electre.js', 'text/javascript']], ['/xlsx.js', ['xlsx.js', 'text/javascript']],
+  ['/style.css', ['style.css', 'text/css']]
 ]);
 const port = Number(process.env.PORT || 3000);
 const json = (res, value) => {
