@@ -10,3 +10,4 @@ evidence/excel_variants/
 *.tmp
 *.bak
 .env
+node_modules/

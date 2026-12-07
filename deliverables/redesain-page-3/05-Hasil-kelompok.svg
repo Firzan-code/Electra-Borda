@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F8FAF7"/>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#173D32"/>
+<text x="58" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">GDSS</text>
+<text x="152" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#D5E5DA">ELECTRE &amp; Borda</text>
+<text x="1034" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Simulasi akademik</text>
+<rect x="0" y="60" width="1280" height="66" rx="0" fill="#FFFFFF"/>
+<text x="58" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Beranda</text>
+<text x="198" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Normalisasi</text>
+<text x="377" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Perbandingan</text>
+<text x="566" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Dominasi</text>
+<text x="732" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Hasil kelompok</text>
+<rect x="732" y="121" width="134.4" height="4" rx="0" fill="#11634F"/>
+<text x="947" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Riwayat</text>
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#172E29">Claude dan Perplexity berbagi peringkat pertama</text>
+<text x="60" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536861">Keduanya memperoleh 5 poin Borda dari tiga penilai dalam simulasi ini.</text>
+<text x="58" y="375" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172E29">Poin Borda per platform</text>
+<rect x="58" y="416" width="1164" height="42" rx="4" fill="#E4ECE6"/>
+<text x="76" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Peringkat</text>
+<text x="256" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Platform</text>
+<text x="504" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Penilai 01</text>
+<text x="679" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Penilai 02</text>
+<text x="854" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Penilai 03</text>
+<text x="1029" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Total poin</text>
+<rect x="58" y="458" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">1 bersama</text>
+<text x="256" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Claude</text>
+<text x="504" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">3</text>
+<text x="679" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1,5</text>
+<text x="854" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,5</text>
+<text x="1029" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">5</text>
+<rect x="58" y="500" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="501" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">1 bersama</text>
+<text x="256" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Perplexity</text>
+<text x="504" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1,5</text>
+<text x="679" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">3</text>
+<text x="854" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,5</text>
+<text x="1029" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">5</text>
+<rect x="58" y="543" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="544" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">3</text>
+<text x="256" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Gemini</text>
+<text x="504" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0</text>
+<text x="679" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1,5</text>
+<text x="854" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">3</text>
+<text x="1029" y="572" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">4,5</text>
+<rect x="58" y="586" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="587" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">4</text>
+<text x="256" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">ChatGPT</text>
+<text x="504" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1,5</text>
+<text x="679" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0</text>
+<text x="854" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">2</text>
+<text x="1029" y="615" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">3,5</text>
+<rect x="58" y="629" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<text x="58" y="692" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172E29">Mengapa hasilnya seri?</text>
+<text x="58" y="731" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536861">Pilihan tiap penilai berbeda. Setelah poin ketiganya dijumlahkan, dua platform memperoleh total tertinggi yang sama.</text>
+<rect x="58" y="789" width="154" height="46" rx="6" fill="#11634F"/>
+<text x="76" y="818" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Simpan hasil</text>
+</svg>

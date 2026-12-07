@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F8FAF7"/>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#173D32"/>
+<text x="58" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">GDSS</text>
+<text x="152" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#D5E5DA">ELECTRE &amp; Borda</text>
+<text x="1034" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Simulasi akademik</text>
+<rect x="0" y="60" width="1280" height="66" rx="0" fill="#FFFFFF"/>
+<text x="58" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Beranda</text>
+<text x="198" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Normalisasi</text>
+<text x="377" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Perbandingan</text>
+<text x="566" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Dominasi</text>
+<text x="732" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Hasil kelompok</text>
+<text x="947" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Riwayat</text>
+<rect x="947" y="121" width="67.2" height="4" rx="0" fill="#11634F"/>
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172E29">Riwayat perhitungan</text>
+<text x="60" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536861">Buka kembali hasil perhitungan yang telah disimpan.</text>
+<text x="58" y="368" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172E29">Hasil tersimpan</text>
+<rect x="58" y="412" width="1164" height="42" rx="4" fill="#E4ECE6"/>
+<text x="76" y="439" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Simulasi</text>
+<text x="506" y="439" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Rekomendasi</text>
+<text x="996" y="439" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Tindakan</text>
+<rect x="58" y="454" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="482" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Pemilihan platform AI</text>
+<text x="506" y="482" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Claude dan Perplexity · 5 poin</text>
+<text x="996" y="482" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Buka rincian</text>
+<rect x="58" y="496" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<text x="58" y="580" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172E29">Rincian simpanan</text>
+<text x="58" y="624" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Periksa data penilai dan identitas rekaman sebelum memulihkan sesi.</text>
+<text x="58" y="705" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Lihat identitas rekaman dan opsi pemulihan</text>
+</svg>

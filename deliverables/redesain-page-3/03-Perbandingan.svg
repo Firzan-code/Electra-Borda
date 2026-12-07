@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F8FAF7"/>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#173D32"/>
+<text x="58" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">GDSS</text>
+<text x="152" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#D5E5DA">ELECTRE &amp; Borda</text>
+<text x="1034" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Simulasi akademik</text>
+<rect x="0" y="60" width="1280" height="66" rx="0" fill="#FFFFFF"/>
+<text x="58" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Beranda</text>
+<text x="198" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Normalisasi</text>
+<text x="377" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Perbandingan</text>
+<rect x="377" y="121" width="115.19999999999999" height="4" rx="0" fill="#11634F"/>
+<text x="566" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Dominasi</text>
+<text x="732" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Hasil kelompok</text>
+<text x="947" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Riwayat</text>
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172E29">Perbandingan platform</text>
+<text x="60" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536861">Lihat kriteria yang mendukung satu platform saat dibandingkan dengan platform lain.</text>
+<text x="58" y="332" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172E29">Penilai 01  ▾</text>
+<text x="58" y="427" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172E29">ChatGPT   ▾</text>
+<text x="308" y="427" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#536861">dibandingkan dengan</text>
+<text x="595" y="427" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172E29">Gemini   ▾</text>
+<rect x="58" y="475" width="1164" height="42" rx="4" fill="#E4ECE6"/>
+<text x="76" y="502" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Indeks</text>
+<text x="326" y="502" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Nilai</text>
+<text x="471" y="502" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Cara membaca</text>
+<rect x="58" y="517" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="545" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Dukungan</text>
+<text x="326" y="545" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,75</text>
+<text x="471" y="545" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Lebih besar berarti lebih banyak bobot mendukung ChatGPT.</text>
+<rect x="58" y="559" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="560" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="588" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Pertentangan</text>
+<text x="326" y="588" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,382</text>
+<text x="471" y="588" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Lebih kecil berarti keberatan terhadap ChatGPT lebih lemah.</text>
+<rect x="58" y="602" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<text x="58" y="665" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172E29">Kriteria pendukung</text>
+<text x="58" y="703" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Ketepatan isi  ·  Relevansi respons  ·  Keterlacakan referensi  ·  Kemudahan penggunaan</text>
+<text x="58" y="825" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Lihat matriks semua pasangan</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F8FAF7"/>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#173D32"/>
+<text x="58" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">GDSS</text>
+<text x="152" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#D5E5DA">ELECTRE &amp; Borda</text>
+<text x="1034" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Simulasi akademik</text>
+<rect x="0" y="60" width="1280" height="66" rx="0" fill="#FFFFFF"/>
+<text x="58" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Beranda</text>
+<text x="198" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Normalisasi</text>
+<rect x="198" y="121" width="105.6" height="4" rx="0" fill="#11634F"/>
+<text x="377" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Perbandingan</text>
+<text x="566" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Dominasi</text>
+<text x="732" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Hasil kelompok</text>
+<text x="947" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Riwayat</text>
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172E29">Normalisasi nilai</text>
+<text x="60" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536861">Nilai tiap platform disetarakan per kriteria, lalu dikalikan dengan bobot penilai.</text>
+<text x="58" y="331" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#172E29">Penilai 01  ▾</text>
+<text x="58" y="402" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172E29">Nilai setelah pembobotan</text>
+<text x="58" y="439" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536861">Setiap baris memperlihatkan pengaruh satu kriteria terhadap empat platform.</text>
+<rect x="58" y="473" width="1164" height="42" rx="4" fill="#E4ECE6"/>
+<text x="76" y="500" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Kriteria</text>
+<text x="441" y="500" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">ChatGPT</text>
+<text x="631" y="500" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Gemini</text>
+<text x="821" y="500" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Claude</text>
+<text x="1011" y="500" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Perplexity</text>
+<rect x="58" y="515" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="543" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Ketepatan isi</text>
+<text x="441" y="543" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,166</text>
+<text x="631" y="543" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,133</text>
+<text x="821" y="543" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,166</text>
+<text x="1011" y="543" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,133</text>
+<rect x="58" y="557" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="558" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Relevansi respons</text>
+<text x="441" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,094</text>
+<text x="631" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,094</text>
+<text x="821" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,117</text>
+<text x="1011" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,094</text>
+<rect x="58" y="600" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="601" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="629" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Keterlacakan referensi</text>
+<text x="441" y="629" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,059</text>
+<text x="631" y="629" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,059</text>
+<text x="821" y="629" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,078</text>
+<text x="1011" y="629" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,098</text>
+<rect x="58" y="643" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="644" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="672" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Kemudahan penggunaan</text>
+<text x="441" y="672" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,059</text>
+<text x="631" y="672" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,047</text>
+<text x="821" y="672" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,047</text>
+<text x="1011" y="672" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,047</text>
+<rect x="58" y="686" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="687" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Kecukupan akses</text>
+<text x="441" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,049</text>
+<text x="631" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,062</text>
+<text x="821" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,037</text>
+<text x="1011" y="715" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,049</text>
+<rect x="58" y="729" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="730" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="758" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">Waktu penyelesaian</text>
+<text x="441" y="758" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,076</text>
+<text x="631" y="758" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,063</text>
+<text x="821" y="758" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,089</text>
+<text x="1011" y="758" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0,07</text>
+<rect x="58" y="772" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<text x="58" y="825" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Lihat nilai normalisasi dan rumus</text>
+</svg>

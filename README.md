@@ -2,7 +2,16 @@
 
 **Judul:** Implementasi GDSS Menggunakan Metode ELECTRE dan Borda dalam Pemilihan Platform Artificial Intelligence untuk Mendukung Produktivitas Akademik Mahasiswa.
 
-**Status saat ini (Progres 1 — 24 November 2026):** Tahap **Analisis, Perancangan Sistem, Validasi Rumus Excel, ERD, dan Desain UI Figma** telah selesai disusun sebagai fondasi bersama tim. Tahap implementasi aplikasi (Backend, Database fisik, dan Frontend) selanjutnya akan dikerjakan sesuai pembagian peran masing-masing anggota.
+## Menjalankan aplikasi web
+
+Aplikasi lokal ini menggunakan HTML, CSS, JavaScript, Node.js 20+ dan MySQL/MariaDB. Enam halaman mengikuti rancangan di `deliverables/redesain-page-3`.
+
+1. Aktifkan MySQL/MariaDB. Pada database baru, impor `Database/gdss_mysql_schema.sql` lalu `Database/gdss_mysql_seed.sql` mengikuti [panduan database](Database/README.md). Jika skenario `demo-v1` sudah tersedia, gunakan database tersebut langsung.
+2. Dari folder proyek, jalankan `npm install`.
+3. Atur variabel lingkungan sesuai akun database lokal. Nilai bawaan menggunakan host `127.0.0.1`, port `3306`, user `root`, password kosong dan database `gdss_electre_borda`. Contoh pengaturan PowerShell untuk port yang berbeda adalah `$env:DB_PORT = "3307"`. Variabel lain adalah `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` dan `PORT`.
+4. Jalankan `npm start` dan buka [aplikasi lokal](http://127.0.0.1:3000). Jalankan `npm test` untuk memeriksa perhitungan.
+
+Pilih penilai di Beranda, ubah bobot atau nilai, lalu pilih **Hitung hasil kelompok**. Halaman perhitungan menampilkan pratinjau dari nilai sesi. **Simpan hasil** menulis input, snapshot, hasil ELECTRE per penilai dan peringkat Borda dalam satu transaksi. Riwayat dapat memuat nilai rekaman kembali ke sesi. Ekspor pada Beranda menghasilkan spreadsheet XML yang dapat dibuka di Excel.
 
 ---
 

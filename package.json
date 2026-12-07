@@ -1,0 +1,8 @@
+{
+  "name": "gdss-electre-borda",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "mysql2": "^3.15.0" }
+}

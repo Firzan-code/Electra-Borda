@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F8FAF7"/>
+<rect x="0" y="0" width="1280" height="60" rx="0" fill="#173D32"/>
+<text x="58" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">GDSS</text>
+<text x="152" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#D5E5DA">ELECTRE &amp; Borda</text>
+<text x="1034" y="37" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Simulasi akademik</text>
+<rect x="0" y="60" width="1280" height="66" rx="0" fill="#FFFFFF"/>
+<text x="58" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Beranda</text>
+<text x="198" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Normalisasi</text>
+<text x="377" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Perbandingan</text>
+<text x="566" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Dominasi</text>
+<rect x="566" y="121" width="76.8" height="4" rx="0" fill="#11634F"/>
+<text x="732" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Hasil kelompok</text>
+<text x="947" y="101" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Riwayat</text>
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#172E29">Peringkat penilai</text>
+<text x="60" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536861">Urutan ditentukan oleh jumlah platform lain yang diungguli menurut ELECTRE.</text>
+<text x="58" y="331" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#172E29">Penilai 01  ▾</text>
+<text x="58" y="414" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172E29">Urutan berdasarkan dominasi</text>
+<rect x="58" y="452" width="1164" height="42" rx="4" fill="#E4ECE6"/>
+<text x="76" y="479" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Peringkat</text>
+<text x="296" y="479" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Platform</text>
+<text x="741" y="479" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172E29">Platform yang diungguli</text>
+<rect x="58" y="494" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="522" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">1</text>
+<text x="296" y="522" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Claude</text>
+<text x="741" y="522" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">2 dari 3</text>
+<rect x="58" y="536" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="537" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="565" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">2</text>
+<text x="296" y="565" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">ChatGPT</text>
+<text x="741" y="565" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1 dari 3</text>
+<rect x="58" y="579" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="580" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="608" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">2</text>
+<text x="296" y="608" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Perplexity</text>
+<text x="741" y="608" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">1 dari 3</text>
+<rect x="58" y="622" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<rect x="58" y="623" width="1164" height="43" rx="0" fill="#FFFFFF"/>
+<text x="76" y="651" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#172E29">4</text>
+<text x="296" y="651" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">Gemini</text>
+<text x="741" y="651" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172E29">0 dari 3</text>
+<rect x="58" y="665" width="1164" height="1" rx="0" fill="#CFDAD3"/>
+<text x="58" y="719" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536861">Platform dengan jumlah dominasi yang sama berbagi peringkat.</text>
+<text x="58" y="825" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#11634F">Lihat matriks dominasi dan ambang</text>
+</svg>
