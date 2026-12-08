@@ -11,7 +11,13 @@ Aplikasi lokal ini menggunakan HTML, CSS, JavaScript, Node.js 20+ dan MySQL/Mari
 3. Atur variabel lingkungan sesuai akun database lokal. Nilai bawaan menggunakan host `127.0.0.1`, port `3306`, user `root`, password kosong dan database `gdss_electre_borda`. Contoh pengaturan PowerShell untuk port yang berbeda adalah `$env:DB_PORT = "3307"`. Variabel lain adalah `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` dan `PORT`.
 4. Jalankan `npm start` dan buka [aplikasi lokal](http://127.0.0.1:3000). Jalankan `npm test` untuk memeriksa perhitungan.
 
-Pilih penilai di Beranda, ubah bobot atau nilai, lalu pilih **Hitung hasil kelompok**. Halaman perhitungan menampilkan pratinjau dari nilai sesi. **Simpan hasil** menulis input, snapshot, hasil ELECTRE per penilai dan peringkat Borda dalam satu transaksi. Riwayat dapat memuat nilai rekaman kembali ke sesi. Ekspor pada Beranda menghasilkan spreadsheet XML yang dapat dibuka di Excel.
+Pilih **Keluar** atau klik **Buka sesi tab baru** untuk login per akun:
+
+- `admin` / `admin123` - **Super Duper Admin**: akses penuh seluruh fitur sistem (kelola seluruh akun, pantau status & tinjau nilai DM, hitung Borda, ekspor lengkap, dan pulihkan riwayat), kecuali mengisi atau mengubah penilaian.
+- `dm01` / `dm01123` - **DM01 (DM Pengawas Status)**: mengisi & mengonfirmasi penilaian sendiri, memantau status pengisian seluruh akun, serta menghitung & mempublikasikan hasil Borda (tidak bisa kelola akun atau pulihkan riwayat).
+- `dm02` / `dm02123` dan `dm03` / `dm03123` - **User Biasa**: mengisi & mengonfirmasi penilaian sendiri (terkunci setelah konfirmasi dengan tombol Edit penilaian), melihat ELECTRE individu, serta melihat hasil akhir Borda dan riwayat (read-only).
+
+Ekspor pada Beranda menghasilkan file Excel `.xlsx` untuk akun yang sedang login (atau seluruh penilai bagi Super Duper Admin).
 
 ---
 

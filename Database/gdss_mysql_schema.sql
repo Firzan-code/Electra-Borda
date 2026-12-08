@@ -11,11 +11,13 @@ SET NAMES utf8mb4;
 
 -- Master skenario
 CREATE TABLE IF NOT EXISTS scenarios (
-    id          VARCHAR(40)  NOT NULL,
-    name        VARCHAR(120) NOT NULL,
-    data_kind   VARCHAR(20)  NOT NULL DEFAULT 'dummy',
-    description TEXT         NULL,
-    created_at  TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    id               VARCHAR(40)  NOT NULL,
+    name             VARCHAR(120) NOT NULL,
+    data_kind        VARCHAR(20)  NOT NULL DEFAULT 'dummy',
+    description      TEXT         NULL,
+    borda_unlocked   TINYINT(1)   NOT NULL DEFAULT 0,
+    published_run_id INT          NULL,
+    created_at       TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT pk_scenarios PRIMARY KEY (id),
     CONSTRAINT chk_scenarios_data_kind CHECK (data_kind IN ('dummy', 'real'))
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -52,15 +54,73 @@ CREATE TABLE IF NOT EXISTS criteria (
         ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Decision maker simulasi; bukan akun pengguna aplikasi
+-- Akun Decision Maker beserta kredensial sesi login masing-masing
 CREATE TABLE IF NOT EXISTS decision_makers (
-    id          INT          NOT NULL AUTO_INCREMENT,
-    scenario_id VARCHAR(40)  NOT NULL,
-    code        VARCHAR(20)  NOT NULL,
-    name        VARCHAR(120) NOT NULL,
+    id            INT          NOT NULL AUTO_INCREMENT,
+    scenario_id   VARCHAR(40)  NOT NULL,
+    code          VARCHAR(20)  NOT NULL,
+    name          VARCHAR(120) NOT NULL,
+    username      VARCHAR(60)  NULL,
+    password_hash VARCHAR(255) NULL,
+    role_label    VARCHAR(120) NULL,
+    is_highest    TINYINT(1)   NOT NULL DEFAULT 0,
+    has_filled    TINYINT(1)   NOT NULL DEFAULT 0,
+    is_confirmed  TINYINT(1)   NOT NULL DEFAULT 0,
+    confirmed_at  TIMESTAMP    NULL,
     CONSTRAINT pk_decision_makers PRIMARY KEY (id),
     CONSTRAINT uq_decision_makers_scenario_code UNIQUE (scenario_id, code),
+    CONSTRAINT uq_decision_makers_username UNIQUE (username),
     CONSTRAINT fk_decision_makers_scenario
+        FOREIGN KEY (scenario_id) REFERENCES scenarios (id)
+        ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Sesi login terpisah per akun Decision Maker
+CREATE TABLE IF NOT EXISTS dm_sessions (
+    token       VARCHAR(64) NOT NULL,
+    dm_id       INT         NOT NULL,
+    scenario_id VARCHAR(40) NOT NULL,
+    created_at  TIMESTAMP   NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    expires_at  DATETIME    NOT NULL,
+    CONSTRAINT pk_dm_sessions PRIMARY KEY (token),
+    CONSTRAINT fk_dm_sessions_dm
+        FOREIGN KEY (dm_id) REFERENCES decision_makers (id)
+        ON DELETE CASCADE,
+    CONSTRAINT fk_dm_sessions_scenario
+        FOREIGN KEY (scenario_id) REFERENCES scenarios (id)
+        ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Akun Super Duper Admin (non-penilai, akses penuh seluruh sistem)
+CREATE TABLE IF NOT EXISTS admin_accounts (
+    id            INT          NOT NULL AUTO_INCREMENT,
+    scenario_id   VARCHAR(40)  NOT NULL,
+    code          VARCHAR(20)  NOT NULL,
+    name          VARCHAR(120) NOT NULL,
+    username      VARCHAR(60)  NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    role_label    VARCHAR(120) NOT NULL,
+    created_at    TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_admin_accounts PRIMARY KEY (id),
+    CONSTRAINT uq_admin_accounts_scenario_code UNIQUE (scenario_id, code),
+    CONSTRAINT uq_admin_accounts_username UNIQUE (username),
+    CONSTRAINT fk_admin_accounts_scenario
+        FOREIGN KEY (scenario_id) REFERENCES scenarios (id)
+        ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Sesi login terpisah untuk Super Duper Admin
+CREATE TABLE IF NOT EXISTS admin_sessions (
+    token       VARCHAR(64) NOT NULL,
+    admin_id    INT         NOT NULL,
+    scenario_id VARCHAR(40) NOT NULL,
+    created_at  TIMESTAMP   NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    expires_at  DATETIME    NOT NULL,
+    CONSTRAINT pk_admin_sessions PRIMARY KEY (token),
+    CONSTRAINT fk_admin_sessions_admin
+        FOREIGN KEY (admin_id) REFERENCES admin_accounts (id)
+        ON DELETE CASCADE,
+    CONSTRAINT fk_admin_sessions_scenario
         FOREIGN KEY (scenario_id) REFERENCES scenarios (id)
         ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

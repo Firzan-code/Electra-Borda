@@ -26,13 +26,13 @@ BEGIN
     -- Semua tabel dan relasi cascade dari ERD harus tersedia.
     SELECT COUNT(*) INTO actual_count FROM information_schema.tables
      WHERE table_schema = DATABASE() AND table_type = 'BASE TABLE';
-    IF actual_count <> 9 THEN
-        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Verifikasi gagal: jumlah tabel bukan 9';
+    IF actual_count <> 12 THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Verifikasi gagal: jumlah tabel bukan 12';
     END IF;
     SELECT COUNT(*) INTO actual_count FROM information_schema.referential_constraints
      WHERE constraint_schema = DATABASE() AND delete_rule = 'CASCADE';
-    IF actual_count <> 14 THEN
-        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Verifikasi gagal: relasi ON DELETE CASCADE bukan 14';
+    IF actual_count <> 19 THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Verifikasi gagal: relasi ON DELETE CASCADE bukan 19';
     END IF;
 
     -- Seed wajib sesuai data/demo.json.
@@ -447,7 +447,7 @@ BEGIN
 
     SELECT
         'PASS' AS verification_status,
-        '9 tabel, seed, validasi bobot/skor/skenario, dan cascade terverifikasi' AS details;
+        '12 tabel, seed, validasi bobot/skor/skenario, dan cascade terverifikasi' AS details;
 END//
 DELIMITER ;
 

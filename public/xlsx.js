@@ -186,14 +186,15 @@ const STYLES_XML = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
   `<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>` +
   `</styleSheet>`;
 
-export function buildGdssWorkbookXlsx({ scenario, result, roleResolver, confirmed = [], bordaUnlocked = false }) {
+export function buildGdssWorkbookXlsx({ scenario, result, publishedResult = null, roleResolver, confirmed = [], bordaUnlocked = false }) {
   const usedNames = new Set();
   const sheets = [];
   const altNames = scenario.alternatives.map(a => a.name);
 
   scenario.judges.forEach((dm, idx) => {
     const info = roleResolver(dm, idx);
-    const statusText = confirmed[idx] ? 'Sudah dikonfirmasi' : 'Belum dikonfirmasi';
+    const isConf = dm.isConfirmed !== undefined ? dm.isConfirmed : confirmed[idx];
+    const statusText = isConf ? 'Sudah dikonfirmasi' : 'Belum dikonfirmasi';
     const sheetName = safeSheetName(`Penilai ${info.code}`, usedNames);
     const weightCol = colLetter(4);
     const firstCritRow = 5;
@@ -202,7 +203,7 @@ export function buildGdssWorkbookXlsx({ scenario, result, roleResolver, confirme
 
     const rows = [
       [{ v: scenario.name || 'Skenario GDSS', s: 1 }],
-      [{ v: `${info.code} — ${info.label}${info.isHighest ? ' (DM Tertinggi)' : ''}`, s: 1 }, '', '', { v: 'Status:', s: 1 }, { v: statusText, s: 0 }],
+      [{ v: `${info.code} - ${info.label}${info.isHighest ? ' (DM Tertinggi)' : ''}`, s: 1 }, '', '', { v: 'Status:', s: 1 }, { v: statusText, s: 0 }],
       [],
       ['Kode', 'Kriteria', 'Tipe', 'Satuan', 'Bobot', ...altNames].map(h => ({ v: h, s: 2 })),
       ...scenario.criteria.map((c, j) => [
@@ -232,14 +233,21 @@ export function buildGdssWorkbookXlsx({ scenario, result, roleResolver, confirme
     });
   });
 
-  if (bordaUnlocked && result) {
+  const groupSource = publishedResult || (bordaUnlocked && result ? {
+    status: result.status,
+    judges: scenario.judges,
+    group: result.group,
+    individuals: result.individuals
+  } : null);
+
+  if (bordaUnlocked && groupSource) {
     const sheetName = safeSheetName('Hasil Borda', usedNames);
-    const dmCols = scenario.judges.map((dm, idx) => {
+    const dmCols = groupSource.judges.map((dm, idx) => {
       const info = roleResolver(dm, idx);
       return `${info.code} (${info.short})`;
     });
     const firstDmCol = colLetter(2);
-    const lastDmCol = colLetter(1 + scenario.judges.length);
+    const lastDmCol = colLetter(1 + groupSource.judges.length);
     const statusMap = {
       tie: 'Seri pada peringkat pertama',
       no_discrimination: 'Semua platform berbagi peringkat pertama',
@@ -248,15 +256,15 @@ export function buildGdssWorkbookXlsx({ scenario, result, roleResolver, confirme
 
     const rows = [
       [{ v: 'Hasil Konsensus Kelompok Borda', s: 1 }],
-      [{ v: 'Status Hasil:', s: 1 }, { v: statusMap[result.status] || result.status, s: 0 }],
+      [{ v: 'Status Hasil:', s: 1 }, { v: statusMap[groupSource.status] || groupSource.status, s: 0 }],
       [],
       ['Peringkat', 'Platform', ...dmCols, 'Total Poin Borda'].map(h => ({ v: h, s: 2 })),
-      ...result.group.map((row, rIdx) => {
+      ...groupSource.group.map((row, rIdx) => {
         const excelRow = 5 + rIdx;
         return [
           { v: row.rank, s: 3 },
           { v: altNames[row.index], s: 3 },
-          ...result.individuals.map(ind => ({ v: Number(ind.ranks[row.index].points), s: 3 })),
+          ...groupSource.individuals.map(ind => ({ v: Number(ind.ranks[row.index].points), s: 3 })),
           { f: `SUM(${firstDmCol}${excelRow}:${lastDmCol}${excelRow})`, v: Number(row.total), s: 4 }
         ];
       })
@@ -273,16 +281,17 @@ export function buildGdssWorkbookXlsx({ scenario, result, roleResolver, confirme
     const sheetName = safeSheetName('Status Konfirmasi', usedNames);
     const rows = [
       [{ v: 'Status Konfirmasi Decision Maker', s: 1 }],
-      [{ v: 'Hasil Borda belum dihitung oleh DM Tertinggi (DM01).', s: 0 }],
+      [{ v: 'Hasil Borda belum dihitung oleh DM01 atau Super Duper Admin.', s: 0 }],
       [],
       ['Kode', 'Peran Decision Maker', 'Hirarki', 'Status'].map(h => ({ v: h, s: 2 })),
       ...scenario.judges.map((dm, idx) => {
         const info = roleResolver(dm, idx);
+        const isConf = dm.isConfirmed !== undefined ? dm.isConfirmed : confirmed[idx];
         return [
           { v: info.code, s: 3 },
           { v: info.label, s: 3 },
-          { v: info.isHighest ? 'DM Tertinggi' : 'Anggota Penilai', s: 3 },
-          { v: confirmed[idx] ? 'Sudah dikonfirmasi' : 'Belum dikonfirmasi', s: 3 }
+          { v: info.isHighest ? 'DM Pengawas Status' : 'User Biasa', s: 3 },
+          { v: isConf ? 'Sudah dikonfirmasi' : 'Belum dikonfirmasi', s: 3 }
         ];
       })
     ];
